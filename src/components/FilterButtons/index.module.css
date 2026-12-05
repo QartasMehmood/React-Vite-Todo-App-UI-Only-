@@ -1,0 +1,56 @@
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px;
+    border: 1px solid #e9ece6;
+    border-radius: 11px;
+    background: #f7f8f5;
+}
+
+.filter,
+.activeFilter {
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 8px;
+    color: #849087;
+    background: transparent;
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: color .18s, background .18s, box-shadow .18s;
+}
+
+.filter:hover {
+    color: #375344;
+    background: #fff;
+}
+
+.activeFilter {
+    color: #345440;
+    background: #fff;
+    box-shadow: 0 1px 4px #22382b13;
+    font-weight: 700;
+}
+
+.filter span,
+.activeFilter span {
+    color: #a1aaa2;
+    font-size: 10px;
+}
+
+@media (max-width: 430px) {
+    .filters {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .filter,
+    .activeFilter {
+        padding: 0 8px;
+    }
+}

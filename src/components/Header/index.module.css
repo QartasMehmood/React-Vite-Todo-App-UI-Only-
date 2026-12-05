@@ -1,0 +1,7 @@
+.header { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 18px; border-bottom: 1px solid #e8e9e3; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: #1f332b; text-decoration: none; font: 800 21px/1 "Trebuchet MS", sans-serif; letter-spacing: -.8px; }
+.brandMark { width: 31px; height: 31px; display: grid; place-items: center; border-radius: 10px; color: white; background: #567b68; font-size: 18px; }
+.headerCenter { display: flex; align-items: center; gap: 8px; color: #879188; font-size: 12px; }
+.headerDot { width: 7px; height: 7px; border-radius: 50%; background: #84a48e; }
+.avatar { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; color: #587463; background: #e5eee7; font-size: 11px; font-weight: 700; }
+@media (max-width: 520px) { .header { min-height: 64px; } .headerCenter { display: none; } }

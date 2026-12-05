@@ -1,0 +1,26 @@
+.card { display: flex; align-items: flex-start; gap: 13px; padding: 17px; border: 1px solid #e9ece6; border-radius: 13px; background: #fff; box-shadow: 0 4px 16px #22382b06; transition: border-color .18s, transform .18s, box-shadow .18s; }
+.card:hover { transform: translateY(-2px); border-color: #d8e2d9; box-shadow: 0 10px 22px #22382b0d; }
+.completeButton { width: 19px; height: 19px; flex: 0 0 19px; display: grid; place-items: center; margin-top: 2px; border: 1.5px solid #cbd5cc; border-radius: 6px; color: #fff; background: #fff; font-size: 12px; cursor: pointer; transition: background .18s, border-color .18s; }
+.completeButton:hover, .checked { border-color: #668b72; background: #668b72; }
+.content { min-width: 0; flex: 1; }
+.titleRow { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.titleRow h3 { margin: 0; color: #293c31; font: 700 14px/1.4 "Trebuchet MS", sans-serif; }
+.description { margin: 5px 0 11px; color: #879188; font-size: 11px; line-height: 1.55; }
+.priority { display: inline-flex; align-items: center; gap: 5px; flex: 0 0 auto; padding: 4px 7px; border-radius: 20px; font-size: 9px; font-weight: 700; }
+.priority > span { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.high { color: #b76d59; background: #fbf0ec; }
+.medium { color: #b38945; background: #faf5e9; }
+.low { color: #668875; background: #edf4ef; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: #9aa39a; font-size: 10px; }
+.tag { padding: 4px 7px; border-radius: 5px; color: #75877a; background: #f2f5f1; }
+.due { display: inline-flex; align-items: center; gap: 4px; }
+.doneLabel { color: #688573; }
+.actions { display: flex; gap: 5px; margin-left: 3px; }
+.actions button { padding: 5px 7px; border: 0; border-radius: 6px; background: transparent; font: inherit; font-size: 10px; cursor: pointer; transition: background .18s, color .18s; }
+.editButton { color: #849087; }
+.deleteButton { color: #b7796b; }
+.editButton:hover { color: #466b54; background: #edf3ee; }
+.deleteButton:hover { color: #a34f42; background: #fbefec; }
+.completed h3 { color: #88958b; text-decoration: line-through; }
+.completed .description { color: #aab2ab; }
+@media (max-width: 560px) { .card { gap: 10px; padding: 14px; } .titleRow { align-items: flex-start; flex-direction: column; gap: 6px; } .actions { flex-direction: column; gap: 2px; } }
