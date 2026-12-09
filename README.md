@@ -1,4 +1,4 @@
-# Pennywise Expense Tracker
+# Expense Tracker
 
 A responsive expense tracker built with React, Vite, and CSS Modules. Add, edit, delete, search, and filter expenses. Entries are saved in your browser with Local Storage.
 
@@ -28,6 +28,6 @@ npm run build
 
 ## Notes
 
-- Expenses are stored locally in the current browser under `pennywise-expenses`.
+- Expenses are stored locally in the current browser under `expense-tracker-expenses`.
 - Clearing browser site data will remove saved expenses.
 - Currency is displayed in Pakistani Rupees (PKR).

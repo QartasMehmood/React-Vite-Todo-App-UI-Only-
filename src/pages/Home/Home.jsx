@@ -19,7 +19,7 @@ const initialExpenses = [
   { id: "sample-2", title: "Ride to campus", amount: 780, category: "Transport", date: today, description: "Transport for the morning classes" },
   { id: "sample-3", title: "Monthly internet", amount: 3200, category: "Bills", date: today, description: "Home internet subscription" },
 ];
-const storageKey = "pennywise-expenses";
+const storageKey = "expense-tracker-expenses";
 const moneyFormatter = new Intl.NumberFormat("en-PK", { style: "currency", currency: "PKR", maximumFractionDigits: 0 });
 const formatMoney = (amount) => moneyFormatter.format(Number(amount) || 0);
 
@@ -80,7 +80,7 @@ function Home() {
             <p className={styles.listFooter}>Your spending, organized in one place <span>✦</span></p>
           </section>
         </div>
-        <footer className={styles.footer}>PENNYWISE <span>·</span> A clearer picture of everyday spending</footer>
+        <footer className={styles.footer}>EXPENSE TRACKER <span>·</span> A clearer picture of everyday spending</footer>
       </main>
     </div>
   );
