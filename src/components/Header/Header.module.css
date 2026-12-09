@@ -1,0 +1,12 @@
+.header { max-width: 1240px; min-height: 82px; margin: auto; padding: 0 32px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e7ebe6; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: #20362b; text-decoration: none; font-size: 21px; font-weight: 800; letter-spacing: -.7px; }
+.logo { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: #264c3b; color: #fff; font-size: 19px; }
+.period { color: #70a488; }
+.tagline { display: flex; align-items: center; gap: 9px; color: #77837c; font-size: 13px; }
+.statusDot { width: 8px; height: 8px; border-radius: 50%; background: #70a488; }
+.profile { display: flex; align-items: center; gap: 10px; }
+.profile > span { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: #e4eee7; color: #315b45; font-weight: 700; }
+.profile div { display: grid; gap: 3px; }
+.profile strong { color: #34453b; font-size: 12px; }
+.profile small { color: #8a958e; font-size: 11px; }
+@media (max-width: 600px) { .header { min-height: 70px; padding: 0 18px; } .tagline { display: none; } .brand { font-size: 19px; } }

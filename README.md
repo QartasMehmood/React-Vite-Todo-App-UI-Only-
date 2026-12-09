@@ -1,16 +1,33 @@
-# React + Vite
+# Pennywise Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive expense tracker built with React, Vite, and CSS Modules. Add, edit, delete, search, and filter expenses. Entries are saved in your browser with Local Storage.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Install [Node.js](https://nodejs.org/) if it is not already installed.
+2. Open a terminal in this project folder.
+3. Install dependencies:
 
-## React Compiler
+   ```bash
+   npm install
+   ```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+4. Start the development server:
 
-## Expanding the ESLint configuration
+   ```bash
+   npm run dev
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. Open the local address printed in the terminal.
+
+## Production build
+
+```bash
+npm run build
+```
+
+## Notes
+
+- Expenses are stored locally in the current browser under `pennywise-expenses`.
+- Clearing browser site data will remove saved expenses.
+- Currency is displayed in Pakistani Rupees (PKR).

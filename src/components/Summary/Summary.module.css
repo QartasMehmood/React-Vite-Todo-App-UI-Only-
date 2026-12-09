@@ -1,0 +1,9 @@
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 28px 0 30px; }
+.card { min-height: 144px; padding: 20px 22px; display: flex; flex-direction: column; align-items: flex-start; border: 1px solid #e8ece7; border-radius: 17px; background: #fff; box-shadow: 0 4px 14px #28433308; }
+.cardTop { width: 100%; display: flex; justify-content: space-between; align-items: center; color: #77837b; font-size: 12px; font-weight: 600; }
+.icon { width: 33px; height: 33px; display: grid; place-items: center; border-radius: 11px; font-size: 17px; }
+.green { color: #367653; background: #eaf4ed; }.blue { color: #477e91; background: #eaf3f5; }.amber { color: #a77b36; background: #faf2e4; }
+.value { margin-top: 11px; color: #243a2e; font-size: clamp(22px, 3vw, 29px); font-weight: 750; letter-spacing: -1px; }
+.note { margin-top: 4px; color: #9aa39d; font-size: 11px; }
+@media (max-width: 700px) { .grid { gap: 10px; } .card { min-height: 132px; padding: 15px; } .cardTop { font-size: 11px; } }
+@media (max-width: 500px) { .grid { grid-template-columns: 1fr 1fr; } .card:first-child { grid-column: 1 / -1; } }
